@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_13",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": false,
+  "audio_note": "no_audio: video has no audio track; no spoken content",
+  "citations": [
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+  ]
+}

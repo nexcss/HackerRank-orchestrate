@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_27",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/postman/api-platform-guide-908447204974668.jpg"
+  ]
+}

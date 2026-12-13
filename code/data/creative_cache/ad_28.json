@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_28",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/att/bring-your-phone-still-1448495016928983.jpg"
+  ]
+}

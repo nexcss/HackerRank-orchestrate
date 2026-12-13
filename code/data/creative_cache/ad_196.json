@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_196",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/att/bring-your-phone-video-1001434886017838.mp4"
+  ]
+}

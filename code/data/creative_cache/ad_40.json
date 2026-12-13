@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_40",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+}

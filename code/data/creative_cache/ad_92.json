@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_92",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+  ]
+}

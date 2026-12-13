@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_18",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+  ]
+}

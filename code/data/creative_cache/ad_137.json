@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_137",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/cursor/demo-first-review-1533986461599660.mp4"
+  ]
+}

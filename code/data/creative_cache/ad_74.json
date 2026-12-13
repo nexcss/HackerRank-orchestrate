@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_74",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+  ]
+}

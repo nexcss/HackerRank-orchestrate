@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_65",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/draftkings/football-season-app-1321092556798997.jpg"
+  ]
+}

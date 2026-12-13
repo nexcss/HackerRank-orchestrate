@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_154",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/apple/android-trade-in-1059952120380116.jpg"
+  ]
+}

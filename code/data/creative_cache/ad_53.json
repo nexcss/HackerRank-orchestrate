@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_53",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+  ]
+}

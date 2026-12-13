@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_48",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+  ]
+}

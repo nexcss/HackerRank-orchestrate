@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_07",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/target/airpods-max-product-still-1136690552479592.jpg"
+  ]
+}

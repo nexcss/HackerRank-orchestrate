@@ -1,0 +1,27 @@
+{
+  "ad_id": "ad_103",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+}

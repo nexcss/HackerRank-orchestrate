@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_66",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+}

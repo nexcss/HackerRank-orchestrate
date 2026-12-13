@@ -1,0 +1,52 @@
+{
+  "ad_id": "ad_36",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "media_type": "image"
+    },
+    {
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+  ]
+}

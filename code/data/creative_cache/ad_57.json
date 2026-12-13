@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_57",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_26",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_72",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/amul/parbhani-parlour-1705825387657865.jpg"
+  ]
+}

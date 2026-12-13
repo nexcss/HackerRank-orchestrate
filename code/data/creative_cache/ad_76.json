@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_76",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+}

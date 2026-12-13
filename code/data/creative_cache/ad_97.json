@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_97",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/puma/app-early-access-1829335934289583.jpg"
+  ]
+}

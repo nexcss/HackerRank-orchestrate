@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_138",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+  ]
+}

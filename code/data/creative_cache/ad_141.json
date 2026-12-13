@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_141",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/github/one-patch-every-repo-1029248403561261.mp4"
+  ]
+}

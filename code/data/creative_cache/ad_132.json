@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_132",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/linkedin/views-without-conversions-1132163459198338.jpg"
+  ]
+}

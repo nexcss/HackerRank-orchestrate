@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_131",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/linkedin/designed-to-work-1117316390974202.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_41",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "media_type": "video"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+  ]
+}

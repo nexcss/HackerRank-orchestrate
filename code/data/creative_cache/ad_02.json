@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_02",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/ikea/free-kit-family-context-1336231831609815.jpg"
+  ]
+}

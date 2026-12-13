@@ -1,0 +1,17 @@
+{
+  "ad_id": "ad_04",
+  "model_name": "gemini-2.5-flash",
+  "prompt_version": "v1",
+  "frame_timestamps": [],
+  "media": [
+    {
+      "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media_type": "image"
+    }
+  ],
+  "has_audio": true,
+  "audio_note": null,
+  "citations": [
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+  ]
+}
