@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_50",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1635
+  ],
   "media": [
     {
       "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+  "cta": "Shop now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Two children, a girl with curly hair on the left and a boy on the right, are playing with a Calico Critters toy house on a white table. The scene transitions to an outdoor advertisement showing the Calico Critters Cozy Cottage house and a collection of toy animal figures with trees and blue sky in the background, accompanied by the Calico Critters logo.",
+    "recommended_edit": "The ad effectively showcases the Cozy Cottage playset with live-action play and product imagery. To enhance clarity, a short on-screen text overlay with the product name and price could be added during the product shot.",
+    "citation": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+  },
   "citations": [
-    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "0ms",
+    "1635ms",
+    "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "Shop now"
   ]
 }

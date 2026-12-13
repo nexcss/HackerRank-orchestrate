@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_41",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3462
+  ],
   "media": [
     {
       "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A woman is sitting in a living room, talking and gesturing during what appears to be a discussion or counseling session.",
+    "recommended_edit": "Ensure the brand logo overlay doesn't block key facial expressions.",
+    "citation": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+  },
   "citations": [
-    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "0ms",
+    "3462ms",
+    "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+    "Learn More"
   ]
 }

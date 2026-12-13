@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_54",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for Ramp featuring a blurred green background with bold white text 'AI costs. Clearer ownership.' and UI cards displaying financial metrics like '$884K spent this week' and token consumption numbers.",
+    "recommended_edit": "The ad design is clean, but the copy mentions tracking spend by team, project, or key, which could be visually reinforced by adding small avatars or team labels inside the UI component for added context.",
+    "citation": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+  },
   "citations": [
-    "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "0ms",
+    "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+    "Learn More"
   ]
 }

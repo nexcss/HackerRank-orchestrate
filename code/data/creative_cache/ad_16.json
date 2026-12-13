@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_16",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3100
+  ],
   "media": [
     {
       "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. \ud83e\udd29",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The first frame shows a close-up of a Starbucks mobile app review order screen on a phone against a beige background with subtle star illustrations. The second frame reveals the full advertisement context, featuring text and images of Starbucks drinks fading into the background above the phone screen.",
+    "recommended_edit": "Ensure visual consistency between frames to maintain user engagement during the transition, perhaps by keeping the beverage imagery slightly more visible or integrating the text elements smoothly with the app interface.",
+    "citation": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+  },
   "citations": [
-    "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "0ms",
+    "3100ms",
+    "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. \ud83e\udd29",
+    "Install Now"
   ]
 }

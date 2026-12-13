@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_49",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Build your AI factory on NVIDIA DGX SuperPOD\u2122, powered by GPU-driven NVIDIA DGX\u2122 systems and Intel\u00ae Xeon\u00ae CPUs.",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A woman with long braided red hair wearing a black long-sleeved shirt is opening a large server rack drawer labeled 'NVIDIA'. The background shows a server room with numerous server racks.",
+    "recommended_edit": "To enhance the professional context and modernize the ad's appeal, add a subtle, clean graphic overlay with glowing connection lines linking the server units, visually representing data flow in an AI factory.",
+    "citation": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+  },
   "citations": [
-    "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "0ms",
+    "Build your AI factory on NVIDIA DGX SuperPOD\u2122, powered by GPU-driven NVIDIA DGX\u2122 systems and Intel\u00ae Xeon\u00ae CPUs.",
+    "Learn more"
   ]
 }

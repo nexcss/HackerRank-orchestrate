@@ -1,8 +1,10 @@
 {
   "ad_id": "ad_103",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
@@ -17,11 +19,20 @@
       "media_type": "image"
     }
   ],
+  "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Three promotional images featuring CHAGEE's tea'ramisu series drinks, showcasing Da Hong Pao Milk Tea, Matcha Latte variants, and their various bases and caps.",
+    "recommended_edit": "The ad consists of three separate product feature images rather than a single cohesive ad carousel. Consider standardizing the formatting or combining key elements into one primary image for a stronger campaign banner.",
+    "citation": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+  },
   "citations": [
     "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
     "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
-    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+    "0ms",
+    "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
   ]
 }

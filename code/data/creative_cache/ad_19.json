@@ -1,0 +1,31 @@
+{
+  "ad_id": "ad_19",
+  "model_name": "gemini-3.5-flash-lite",
+  "prompt_version": "v1",
+  "frame_timestamps": [
+    0,
+    550
+  ],
+  "media": [
+    {
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media_type": "video"
+    }
+  ],
+  "ad_copy": "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+  "cta": "Learn More",
+  "has_audio": true,
+  "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Two sequential frames from a Cadbury Secret Santa ad showing a purple post office window opening to reveal a postal worker.",
+    "recommended_edit": "To align the opening visual more closely with the ad's prompt, ensure the window opening shot introduces the surprise element or product payoff earlier for higher engagement.",
+    "citation": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+  },
+  "citations": [
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "0ms",
+    "550ms",
+    "Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.",
+    "Learn More"
+  ]
+}

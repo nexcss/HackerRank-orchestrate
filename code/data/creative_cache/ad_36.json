@@ -1,8 +1,10 @@
 {
   "ad_id": "ad_36",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
@@ -37,8 +39,15 @@
       "media_type": "image"
     }
   ],
+  "ad_copy": null,
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad presents the DailyObjects 'Stack Leatherette' phone cases across four vertical display images. Image 1 features multiple cases in various colors (black, blue, red, tan) stacked diagonally with the headline 'Stack Leatherette: A Finer Way To Stack'. Image 2 highlights a blue case with the copy 'Simply Timeless: A Refined Silhouette of Rich Leatherette.' Image 3 shows a person holding a red phone case in an urban setting. Image 4 focuses on a tan case with the heading 'Elevated Protection: Raised Camera Bezel For Everyday Protection.'",
+    "recommended_edit": "To enhance conversion and brand recall, add a clear call-to-action (CTA) button such as 'Shop Now' or 'Explore Collection' on the key promotional frames, especially the final image.",
+    "citation": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg"
+  },
   "citations": [
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
@@ -47,6 +56,7 @@
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
-    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "0ms"
   ]
 }

@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_06",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An Apple holiday shopping ad featuring three iPhones in colorful cases at the top with the text 'Give the gift of whoa!', and two product categories below inside dark green boxes: an iPad with a keyboard accessory on the left and an AirTag on the right.",
+    "recommended_edit": "Incorporate the user's requested copy 'Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.' and the CTA 'Shop Now' naturally into the layout, such as adding a footer banner or caption area.",
+    "citation": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+  },
   "citations": [
-    "media/target/apple-holiday-assortment-1332346628909092.jpg"
+    "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "0ms",
+    "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+    "Shop Now"
   ]
 }

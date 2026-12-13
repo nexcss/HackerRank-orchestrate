@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_56",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad displays an interface showing AI spending metrics with bold typography against a green gradient background.",
+    "recommended_edit": "To improve conversion rates, consider moving the CTA button to be more prominently positioned alongside the primary metric card.",
+    "citation": "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+  },
   "citations": [
-    "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "0ms",
+    "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+    "Learn More"
   ]
 }

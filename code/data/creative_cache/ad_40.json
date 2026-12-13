@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_40",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad displays a concept image of a silver iPhone 18 Pro showing both the front screen with a Dynamic Island and the redesigned back camera layout.",
+    "recommended_edit": "Update the product render to match the final official release design of the iPhone 18 Pro once specifications and marketing assets are finalized.",
+    "citation": "media/apple/iphone-trade-in-1446205074020714.jpg"
+  },
   "citations": [
-    "media/apple/iphone-trade-in-1446205074020714.jpg"
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "0ms",
+    "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+    "Shop Now"
   ]
 }

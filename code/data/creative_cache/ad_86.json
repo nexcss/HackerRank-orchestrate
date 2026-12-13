@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_86",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A red plastic waist-twisting exercise disc with textured foot placements and magnetic nodes, presented against a white background.",
+    "recommended_edit": "Change the background color to a soft, modern gradient to make the product stand out more dynamically.",
+    "citation": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+  },
   "citations": [
-    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "0ms",
+    "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+    "Shop Now"
   ]
 }

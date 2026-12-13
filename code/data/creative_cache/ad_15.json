@@ -1,0 +1,31 @@
+{
+  "ad_id": "ad_15",
+  "model_name": "gemini-3.5-flash-lite",
+  "prompt_version": "v1",
+  "frame_timestamps": [
+    0,
+    2033
+  ],
+  "media": [
+    {
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "media_type": "video"
+    }
+  ],
+  "ad_copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+  "cta": "Install Now",
+  "has_audio": true,
+  "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a sequence showing a woman receiving a Starbucks green iced beverage at a drive-thru, then cutting to her holding her smartphone and car keys outdoors. Text overlay at the top reads 'STARBUCKS REWARDS' with a '[FUNKY MUSIC]' caption.",
+    "recommended_edit": "Ensure the brand logo and drink container are clearly visible throughout the opening frame to maximize brand recall within the first second.",
+    "citation": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+  },
+  "citations": [
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "0ms",
+    "2033ms",
+    "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+    "Install Now"
+  ]
+}

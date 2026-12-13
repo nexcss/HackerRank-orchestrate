@@ -1,10 +1,23 @@
 {
   "ad_id": "ad_58",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [],
+  "ad_copy": "Schedule a test post\nOpen on the calendar",
+  "cta": "Schedule a test post",
   "has_audio": true,
   "audio_note": null,
-  "citations": []
+  "vlm_summary": {
+    "visual_summary": "An ad featuring the text 'Schedule a test post' and 'Open on the calendar' with a corresponding call to action.",
+    "recommended_edit": "None",
+    "citation": "Schedule a test post"
+  },
+  "citations": [
+    "0ms",
+    "Schedule a test post\nOpen on the calendar",
+    "Schedule a test post"
+  ]
 }

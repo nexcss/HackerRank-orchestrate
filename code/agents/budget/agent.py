@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
+from pathlib import Path
 from typing import Any
 
 from tools import (
@@ -10,6 +13,10 @@ from tools import (
     get_primary_metric,
     get_secondary_metric,
 )
+from llm import DEFAULT_TEXT_MODEL, generate
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+THRESHOLD_CACHE_PATH = REPO_ROOT / "code" / "data" / "threshold_cache.json"
 
 
 def _check_operator(val: float, op: str, limit: float) -> bool:
@@ -40,6 +47,43 @@ def release_test_reservation(ledger: dict[str, Any], reason: str = "test_rejecte
 class BudgetAgent:
     """Validates eligibility, spend caps, guardrails, thresholds, and ledger."""
 
+    def __init__(self, use_model_threshold: bool = True, model: str = DEFAULT_TEXT_MODEL) -> None:
+        self.use_model_threshold = use_model_threshold
+        self.model = model
+        self._threshold_cache: dict[str, Any] = {}
+        if THRESHOLD_CACHE_PATH.exists():
+            self._threshold_cache = json.loads(THRESHOLD_CACHE_PATH.read_text(encoding="utf-8"))
+
+    def extract_threshold(self, question: str, *, case_id: str = "", prompt_version: str = "v1") -> dict[str, Any] | None:
+        """Extract evidence threshold from question via a model call (no regex)."""
+        key = hashlib.sha256(f"{self.model}:{prompt_version}:{question}".encode("utf-8")).hexdigest()
+        if key in self._threshold_cache:
+            return self._threshold_cache[key]
+
+        prompt = (
+            "Read this marketing request question and extract any explicit minimum evidence threshold "
+            "(for example, 'Require at least 9 confirmed outcomes before funding an unproven option').\n"
+            "Return ONLY valid JSON. If there is a threshold, return:\n"
+            '{"threshold_type": "min_outcomes", "value": <number>, "source_span": "<exact substring from question>"}\n'
+            "If there is NO explicit evidence threshold, return: null\n\n"
+            f"Question:\n{question}"
+        )
+        raw, _, _ = generate(
+            prompt,
+            model=self.model,
+            prompt_version=prompt_version,
+            case_id=case_id,
+            agent_name="budget",
+        )
+        raw = raw.strip()
+        if raw.startswith("```"):
+            raw = raw.strip("`").removeprefix("json").strip()
+        parsed = None if raw.lower() == "null" else json.loads(raw)
+        self._threshold_cache[key] = parsed
+        THRESHOLD_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        THRESHOLD_CACHE_PATH.write_text(json.dumps(self._threshold_cache, indent=2), encoding="utf-8")
+        return parsed
+
     def evaluate(
         self,
         *,
@@ -56,9 +100,13 @@ class BudgetAgent:
         reserved_test_usd: float = 0.0,
         reserved_edit_usd: float = 0.0,
         extracted_threshold: dict[str, Any] | None = None,
+        auto_extract_threshold: bool = False,
     ) -> dict[str, Any]:
         reasons: list[str] = []
         vetoed = False
+
+        if extracted_threshold is None and auto_extract_threshold and self.use_model_threshold:
+            extracted_threshold = self.extract_threshold(question, case_id=case_id)
 
         # 1. Threshold source_span substring check
         min_outcomes: float | None = None
@@ -153,6 +201,7 @@ class BudgetAgent:
                 "reserved_edit_usd": float(reserved_edit_usd),
             },
             "ledger": ledger,
+            "extracted_threshold": extracted_threshold,
             "status": status,
             "reasons": reasons,
         }

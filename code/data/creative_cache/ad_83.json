@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_83",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2669
+  ],
   "media": [
     {
       "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Spend less on the many, many, many mouths you feed on Amazon Grocery. \ud83e\udd6a\ud83e\udd6a\ud83e\udd6a Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a woman discovering Amazon Grocery delivery bags on her doorstep in the first scene, followed by a close-up of a smartphone displaying the Amazon Grocery app interface with fresh produce and grocery delivery options.",
+    "recommended_edit": "To enhance engagement, include on-screen price tags or a prominent call-to-action banner highlighting the 'Shop 1000+ items under $5' deal right from the start of the video.",
+    "citation": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+  },
   "citations": [
-    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "0ms",
+    "2669ms",
+    "Spend less on the many, many, many mouths you feed on Amazon Grocery. \ud83e\udd6a\ud83e\udd6a\ud83e\udd6a Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+    "Shop Now"
   ]
 }

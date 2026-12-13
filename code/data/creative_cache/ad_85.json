@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_85",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A man wearing a black Nike polo shirt and black pants against a white background.",
+    "recommended_edit": "To emphasize the new user promotion, add a bold overlay badge at the top left corner reading 'First-Order Offer', accompanied by a clean price drop indicator near the bottom hem of the polo.",
+    "citation": "ad_85"
+  },
   "citations": [
-    "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "0ms",
+    "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+    "Shop Now"
   ]
 }

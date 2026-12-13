@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_108",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3950
+  ],
   "media": [
     {
       "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+  "cta": "Sign Up",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad opens on a solid purple screen which transitions to text reading 'Launch sooner' above a slider with a white dot on a line.",
+    "recommended_edit": "Ensure the brand logo or clearer product identification appears earlier in the transition to communicate the value proposition immediately.",
+    "citation": "media/stripe/get-paid-without-code-956203527035969.mp4"
+  },
   "citations": [
-    "media/stripe/get-paid-without-code-956203527035969.mp4"
+    "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "0ms",
+    "3950ms",
+    "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+    "Sign Up"
   ]
 }

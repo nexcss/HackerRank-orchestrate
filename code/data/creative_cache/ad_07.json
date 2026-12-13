@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_07",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The user provided an image showing a pair of white wireless earbuds resembling Apple AirPods (specifically AirPods 4 or similar generation without silicone ear tips). The provided ad text mentions 'Apple AirPods Max - Blue' and 'Target', which is a mismatch since the image displays standard earbuds rather than over-ear headphones.",
+    "recommended_edit": "Update the ad visual to feature the Apple AirPods Max in Blue to match the product description, or update the copy to correctly identify the product shown as AirPods.",
+    "citation": "media/target/airpods-max-product-still-1136690552479592.jpg"
+  },
   "citations": [
-    "media/target/airpods-max-product-still-1136690552479592.jpg"
+    "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "0ms",
+    "Shop the latest at Target. Apple AirPods Max - Blue",
+    "Shop Now"
   ]
 }

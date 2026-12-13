@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_99",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A young Black woman wearing a black and white Puma track jacket stands in a brightly lit, pink-hued studio space, holding a smartphone and looking at the camera.",
+    "recommended_edit": "To better align with the Puma brand and the 'Shop the PUMA App' messaging, integrate the Puma leaping cat logo more prominently into the lower-third or near the CTA button, and overlay clear typography stating 'Shop the PUMA App for exclusive drops'.",
+    "citation": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+  },
   "citations": [
-    "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "0ms",
+    "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+    "Install Now"
   ]
 }

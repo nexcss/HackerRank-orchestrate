@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_47",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+  "cta": "Download",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An aisle in a modern data center with server racks lining both sides, a raised perforated floor, and bright overhead lighting.",
+    "recommended_edit": "Ensure the lighting reflections and rack hardware details remain crisp and clear for professional data center marketing.",
+    "citation": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+  },
   "citations": [
-    "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "0ms",
+    "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+    "Download"
   ]
 }

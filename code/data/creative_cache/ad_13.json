@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_13",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2033
+  ],
   "media": [
     {
       "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
       "media_type": "video"
     }
   ],
-  "has_audio": false,
-  "audio_note": "no_audio: video has no audio track; no spoken content",
+  "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+  "cta": "Install Now",
+  "has_audio": true,
+  "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a sequence showing a woman receiving a Starbucks green iced beverage and then using her phone while holding car keys, highlighting convenience features like order scheduling.",
+    "recommended_edit": "To emphasize the convenience of ordering ahead for quick breaks, consider adding a text overlay on the first frame reading 'Order Ahead & Skip the Wait' to immediately reinforce the ad's core message.",
+    "citation": "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+  },
   "citations": [
-    "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "0ms",
+    "2033ms",
+    "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "Install Now"
   ]
 }

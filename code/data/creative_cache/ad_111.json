@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_111",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    6173
+  ],
   "media": [
     {
       "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+  "cta": "Sign Up",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a man speaking directly to the camera with captions like 'I WAS' and 'I USE' appearing on screen. The top of the video shows a small portion of a user interface, and the background includes a shelf with books and an indistinct room setup.",
+    "recommended_edit": "Ensure the user interface or product feature mentioned ('Stripe payment link') is clearly displayed earlier or throughout the video rather than just at the very end to better capture attention.",
+    "citation": "media/stripe/share-a-payment-link-1683921193299585.mp4"
+  },
   "citations": [
-    "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "0ms",
+    "6173ms",
+    "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+    "Sign Up"
   ]
 }

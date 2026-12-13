@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_97",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/puma/app-early-access-1829335934289583.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Looking for early-access drops? Check what\u2019s available in the PUMA app before placing your first order.",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad for the PUMA app featuring two models in a retro-styled room with a PUMA logo in the top left corner, a boombox on a wooden table, and text elements promoting early-access drops.",
+    "recommended_edit": "Consider brightening the lighting slightly to make the products, especially the footwear and apparel details, stand out more against the muted background.",
+    "citation": "media/puma/app-early-access-1829335934289583.jpg"
+  },
   "citations": [
-    "media/puma/app-early-access-1829335934289583.jpg"
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "0ms",
+    "Looking for early-access drops? Check what\u2019s available in the PUMA app before placing your first order.",
+    "Install Now"
   ]
 }

@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_112",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3950
+  ],
   "media": [
     {
       "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Get paid today with no code, no website. Launch today",
+  "cta": "Sign Up",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad opens on a solid purple background screen with no elements (0ms), then transitions to reveal the text 'Launch sooner' with a slider element at the bottom (3950ms).",
+    "recommended_edit": "Ensure the brand messaging 'Get paid today with no code, no website. Launch today' and CTA 'Sign Up' are clearly introduced or made prominent during the animation rather than just showing abstract text.",
+    "citation": "media/stripe/get-paid-without-code-956203527035969.mp4"
+  },
   "citations": [
-    "media/stripe/get-paid-without-code-956203527035969.mp4"
+    "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "0ms",
+    "3950ms",
+    "Get paid today with no code, no website. Launch today",
+    "Sign Up"
   ]
 }

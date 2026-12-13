@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_79",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "discover Renault Kangoo Kangoo",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for the Renault Kangoo Van featuring a white van against a grey gradient background with the Renault logo.",
+    "recommended_edit": "Add the copy 'Discover Renault Kangoo' and a CTA button 'Learn More' at the bottom of the ad to prompt user interaction.",
+    "citation": "media/renault/discover-kangoo-28046608111677272.jpg"
+  },
   "citations": [
-    "media/renault/discover-kangoo-28046608111677272.jpg"
+    "media/renault/discover-kangoo-28046608111677272.jpg",
+    "0ms",
+    "discover Renault Kangoo Kangoo",
+    "Learn More"
   ]
 }

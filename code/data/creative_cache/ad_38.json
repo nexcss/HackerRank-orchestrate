@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_38",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a conceptual or futuristic white iPhone design shown from both the back and front perspectives against a clean white background.",
+    "recommended_edit": "The image quality is clean and sharp, perfectly matching the sleek Apple aesthetic. No edits are necessary.",
+    "citation": "media/apple/iphone-trade-in-1446205074020714.jpg"
+  },
   "citations": [
-    "media/apple/iphone-trade-in-1446205074020714.jpg"
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "0ms",
+    "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+    "Shop Now"
   ]
 }

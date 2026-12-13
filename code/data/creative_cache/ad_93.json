@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_93",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+  "cta": "See available sizes",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A clean side profile shot of the Nike Air Monarch IV in all black on a plain white background, commonly referred to as the quintessential \"dad shoe\".",
+    "recommended_edit": "The image is clean and professionally lit, suitable for e-commerce. No changes necessary.",
+    "citation": "media/nike/air-monarch-work-3422506447952881.jpg"
+  },
   "citations": [
-    "media/nike/air-monarch-work-3422506447952881.jpg"
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "0ms",
+    "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+    "See available sizes"
   ]
 }

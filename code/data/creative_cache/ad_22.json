@@ -1,0 +1,31 @@
+{
+  "ad_id": "ad_22",
+  "model_name": "gemini-3.5-flash-lite",
+  "prompt_version": "v1",
+  "frame_timestamps": [
+    0,
+    1080
+  ],
+  "media": [
+    {
+      "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media_type": "video"
+    }
+  ],
+  "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+  "cta": "Learn More",
+  "has_audio": true,
+  "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad opens with a purple 'Cadbury Secret Santa Postal Service' window display, transitioning to a postal worker opening the shutter.",
+    "recommended_edit": "Ensure the brand name 'Cadbury' and holiday theme are clearly highlighted from the start to capture interest.",
+    "citation": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+  },
+  "citations": [
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "0ms",
+    "1080ms",
+    "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+    "Learn More"
+  ]
+}

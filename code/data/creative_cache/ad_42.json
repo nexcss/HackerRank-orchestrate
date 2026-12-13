@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_42",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1835
+  ],
   "media": [
     {
       "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "In an ad for Samsung, a young man and woman are sitting on a couch. The woman on the left holds a light-colored smartphone while looking off-camera. The man on the right holds a dark smartphone, wearing a green knit shirt over a white tee. The screen displays 'SAMSUNG presents' in white text over the video.",
+    "recommended_edit": "Ensure the Samsung branding text is crisp and prominently centered over the characters to emphasize the product showcase.",
+    "citation": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+  },
   "citations": [
-    "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "0ms",
+    "1835ms",
+    "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+    "Learn More"
   ]
 }

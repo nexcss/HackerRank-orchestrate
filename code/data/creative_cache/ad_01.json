@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_01",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An older woman in a red cardigan holds a drill, looking seriously towards the camera, while a toddler plays with blocks on the floor next to a white dresser in the background.",
+    "recommended_edit": "Ensure the text overlay 'Anchoring furniture keeps homes safer' has high contrast and is legible across all background lighting.",
+    "citation": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+  },
   "citations": [
-    "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "0ms",
+    "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+    "Learn More"
   ]
 }

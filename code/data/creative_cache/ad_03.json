@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_03",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for IKEA shows a woman standing next to a tilted white dresser with pulled-out drawers, demonstrating the tipping hazard. The text overlay reads 'Anchoring furniture keeps homes safer'.",
+    "recommended_edit": "Incorporate the specified ad copy ('Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here') and CTA ('Learn More') into the layout to align with the campaign guidelines.",
+    "citation": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+  },
   "citations": [
-    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "0ms",
+    "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+    "Learn More"
   ]
 }

@@ -1,10 +1,23 @@
 {
   "ad_id": "ad_12",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [],
+  "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
-  "citations": []
+  "vlm_summary": {
+    "visual_summary": "Text ad for Starbucks highlighting app ordering and scheduled pickup for tight breaks, featuring the 'Install Now' call-to-action.",
+    "recommended_edit": "Add a dynamic countdown timer or an image of a popular Starbucks beverage to increase visual engagement and urgency.",
+    "citation": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+  },
+  "citations": [
+    "0ms",
+    "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "Install Now"
+  ]
 }

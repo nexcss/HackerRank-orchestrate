@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_94",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A Nike Air Monarch IV white and navy sneaker is shown on a white background, casting a soft shadow underneath. The ad copy reads 'Get the gear that goes hard on and off the field. Nike Air Monarch IV' with a 'Shop Now' call to action.",
+    "recommended_edit": "To make the shoe stand out more against the white background, the shadow underneath could be intensified or a subtle colored gradient background could be introduced.",
+    "citation": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+  },
   "citations": [
-    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "0ms",
+    "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+    "Shop Now"
   ]
 }

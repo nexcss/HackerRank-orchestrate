@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_32",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2067
+  ],
   "media": [
     {
       "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+  "cta": "Shop now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The first frame (0ms) is completely black, followed by a transition to a close-up of a red leatherette phone case featuring a logo and circular cutouts (2067ms).",
+    "recommended_edit": "Remove the initial black frame (0ms) to ensure the video starts immediately with the product shot.",
+    "citation": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+  },
   "citations": [
-    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "0ms",
+    "2067ms",
+    "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+    "Shop now"
   ]
 }

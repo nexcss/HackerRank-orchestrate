@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_66",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Introducing the new way to play - Battle Royale!\ud83c\udfc8 Snake Drafts. BIG Same-Day Prizes!",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A dark, scale-patterned background with an orange banner reading 'INTRODUCING', followed by the 'BATTLE ROYALE' logo in white and orange. The DraftKings logo and NFL partnership badge appear at the bottom alongside required legal gambling disclaimers.",
+    "recommended_edit": "To align the ad visual with the copy about snake drafts and big prizes, add graphical elements or text callouts representing snake drafts and same-day prizes near the center, and incorporate an 'Install Now' CTA button.",
+    "citation": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  },
   "citations": [
-    "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "0ms",
+    "Introducing the new way to play - Battle Royale!\ud83c\udfc8 Snake Drafts. BIG Same-Day Prizes!",
+    "Install Now"
   ]
 }

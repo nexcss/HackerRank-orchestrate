@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_04",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad showing an older woman standing next to a tipping white dresser with open drawers, demonstrating the hazard of unanchored furniture. The headline reads 'Anchoring furniture keeps homes safer'.",
+    "recommended_edit": "Update the headline and add the CTA button to align with the provided copy: 'Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here' with a 'Learn More' CTA.",
+    "citation": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+  },
   "citations": [
-    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "0ms",
+    "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+    "Learn More"
   ]
 }

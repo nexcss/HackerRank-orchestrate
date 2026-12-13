@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_37",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+  "cta": "Check trade-in value",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad image showing a concept design of a sleek, black smartphone with a unique triple-camera bump on the back and a full-screen display on the right, placed against a white background.",
+    "recommended_edit": "The image features a fictional or concept design of an iPhone (iPhone 18 Pro) paired with text about trading in an Android phone. Ensure the product render accurately reflects real Apple branding or official product hardware if representing a specific future model, though as a concept it effectively visualizes a high-end device.",
+    "citation": "media/apple/android-trade-in-1059952120380116.jpg"
+  },
   "citations": [
-    "media/apple/android-trade-in-1059952120380116.jpg"
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "0ms",
+    "Save on a new iPhone 18 Pro by trading in your Android phone.",
+    "Check trade-in value"
   ]
 }

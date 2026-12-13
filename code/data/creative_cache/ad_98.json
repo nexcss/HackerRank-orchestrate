@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_98",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Shopping PUMA on your phone? Open the app to browse what\u2019s available and place your first app order.",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A young Black woman wearing a black and white Puma track jacket leans against a white surface, looking at her smartphone. The lighting is purple-toned in what appears to be a studio setting.",
+    "recommended_edit": "To enhance the ad, add a subtle glowing UI overlay or product card floating near the phone to visually reinforce the 'Shopping PUMA on your phone' message.",
+    "citation": "media/puma/app-exclusive-drops-1080446293931056.jpg"
+  },
   "citations": [
-    "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "0ms",
+    "Shopping PUMA on your phone? Open the app to browse what\u2019s available and place your first app order.",
+    "Install Now"
   ]
 }

@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_65",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Get in on the action and take your shot to win BIG all season long!\ud83c\udfc8 Play DraftKings DFS today!",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad displays a DraftKings promotion highlighting a user who won $50,000 with a $3 lineup, showing the winning lineup on a smartphone screen against a football field background.",
+    "recommended_edit": "Incorporate the user's requested copy ('Get in on the action and take your shot to win BIG all season long!\ud83c\udfc8 Play DraftKings DFS today!') and CTA ('Install Now') prominently into the layout.",
+    "citation": "media/draftkings/football-season-app-1321092556798997.jpg"
+  },
   "citations": [
-    "media/draftkings/football-season-app-1321092556798997.jpg"
+    "media/draftkings/football-season-app-1321092556798997.jpg",
+    "0ms",
+    "Get in on the action and take your shot to win BIG all season long!\ud83c\udfc8 Play DraftKings DFS today!",
+    "Install Now"
   ]
 }

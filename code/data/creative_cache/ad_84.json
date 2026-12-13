@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_84",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2669
+  ],
   "media": [
     {
       "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. \ud83e\udd6c\ud83c\udf4e\ud83e\udd55 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A customer receives an Amazon Grocery delivery at their doorstep and later browses the Amazon app on a smartphone showing 'Low prices, everyday' with grocery staples.",
+    "recommended_edit": "To better connect the visual delivery scene with the text callout about saving money on health trends, superimpose the 'Shop 1000+ items under $5' text overlay directly onto the first scene above the delivery bags.",
+    "citation": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+  },
   "citations": [
-    "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "0ms",
+    "2669ms",
+    "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. \ud83e\udd6c\ud83c\udf4e\ud83e\udd55 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+    "Shop Now"
   ]
 }

@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_89",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Lifestyle Must-Haves from \u20b9199 New user offer: Get 10% off upto Rs 100 on your first order!",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A person posing in a black Nike polo shirt against a plain white background, exemplifying sportswear apparel.",
+    "recommended_edit": "Center the model more precisely and incorporate a lifestyle-themed background to better highlight 'Lifestyle Must-Haves'.",
+    "citation": "media/flipkart/apparel-first-order-2747340085716616.jpg"
+  },
   "citations": [
-    "media/flipkart/apparel-first-order-2747340085716616.jpg"
+    "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "0ms",
+    "Lifestyle Must-Haves from \u20b9199 New user offer: Get 10% off upto Rs 100 on your first order!",
+    "Shop Now"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "ad_id": "ad_106",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
@@ -17,11 +19,21 @@
       "media_type": "image"
     }
   ],
+  "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad presents three promotional images featuring CHAGEE's new tea'ramisu series drinks, highlighting Da Hong Pao milk tea with a cap, Matcha latte variations, and the standard milk tea version.",
+    "recommended_edit": "To enhance engagement, consider highlighting customer reviews or emphasizing the limited-time nature of these special flavors.",
+    "citation": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg"
+  },
   "citations": [
     "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
     "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
-    "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg"
+    "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+    "0ms",
+    "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+    "Learn More"
   ]
 }

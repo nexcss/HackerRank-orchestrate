@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_73",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for a new Amul Parlour showing the storefront with two staff members inside, the iconic Amul girl character on the roof, text stating 'ALL OF AMUL. ALL IN ONE PLACE.', and location details 'VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401'.",
+    "recommended_edit": "Update the location details to reflect a new parlour opening or customize the promotional copy to match the provided text: 'Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.'",
+    "citation": "media/amul/parbhani-parlour-1705825387657865.jpg"
+  },
   "citations": [
-    "media/amul/parbhani-parlour-1705825387657865.jpg"
+    "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "0ms",
+    "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+    "Learn more"
   ]
 }

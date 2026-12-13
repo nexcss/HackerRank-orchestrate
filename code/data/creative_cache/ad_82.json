@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_82",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2669
+  ],
   "media": [
     {
       "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a woman receiving Amazon Grocery delivery bags at her doorstep, followed by a close-up of a smartphone displaying the Amazon app with fresh produce and grocery options.",
+    "recommended_edit": "Ensure the text on the phone screen in the second frame is slightly sharper to enhance readability of the 'Low prices, every day' headline.",
+    "citation": "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+  },
   "citations": [
-    "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "0ms",
+    "2669ms",
+    "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+    "Shop Now"
   ]
 }

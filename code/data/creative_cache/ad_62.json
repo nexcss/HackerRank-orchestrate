@@ -1,10 +1,23 @@
 {
   "ad_id": "ad_62",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [],
+  "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+  "cta": "Schedule a test post",
   "has_audio": true,
   "audio_note": null,
-  "citations": []
+  "vlm_summary": {
+    "visual_summary": "The ad copy instructs the user to schedule their launch announcement once and verify it on two assigned channels, accompanied by the call to action 'Schedule a test post'.",
+    "recommended_edit": "To improve conversion, make the benefit more explicit (e.g., 'Save time by scheduling...') and ensure the CTA highlights speed or ease, such as 'Test your post now'.",
+    "citation": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels."
+  },
+  "citations": [
+    "0ms",
+    "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+    "Schedule a test post"
+  ]
 }

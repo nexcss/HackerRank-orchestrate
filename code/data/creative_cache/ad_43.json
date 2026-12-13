@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_43",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3462
+  ],
   "media": [
     {
       "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It\u2019s time to switch",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A woman with long brown hair is speaking and gesturing in an indoor setting while seated in a chair, with Samsung branding overlaying the video.",
+    "recommended_edit": "Ensure the brand logo placement does not obstruct key facial expressions or gestures for a cleaner visual.",
+    "citation": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+  },
   "citations": [
-    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "0ms",
+    "3462ms",
+    "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It\u2019s time to switch",
+    "Learn More"
   ]
 }

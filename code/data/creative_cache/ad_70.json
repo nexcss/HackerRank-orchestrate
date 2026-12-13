@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_70",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2680
+  ],
   "media": [
     {
       "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Two consecutive frames of an animated cartoon scene depicting a Christmas or festive party with people wearing reindeer antlers and dancing reindeer, featuring a Red Bull can.",
+    "recommended_edit": "To enhance brand recall and visual flow, introduce the Red Bull can earlier in the sequence or maintain a more prominent logo placement throughout the dancing transition.",
+    "citation": "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  },
   "citations": [
-    "media/red-bull/festive-plans-2-4732549503647523.mp4"
+    "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "0ms",
+    "2680ms",
+    "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+    "Learn more"
   ]
 }

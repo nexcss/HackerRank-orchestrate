@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_74",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for an Amul Ice-Cream Parlour featuring an image of the storefront and interior seating. The main text reads 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and includes a specific address in Maharashtra. The top left corner has the Amul logo.",
+    "recommended_edit": "Update the address text at the bottom to reflect the location mentioned in the copy ('Panchvati, Nashik') and update the headline copy to match the campaign message.",
+    "citation": "ad_74"
+  },
   "citations": [
-    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "0ms",
+    "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+    "Learn more"
   ]
 }

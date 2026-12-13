@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_05",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a woman standing next to a dangerously tipped-over white chest of drawers with open drawers and items falling off. The woman points at the unsteady furniture, highlighting the danger of unanchored furniture.",
+    "recommended_edit": "To enhance clarity and visual impact, make the unstable chest of drawers more central or add a subtle warning icon near the tipping unit, ensuring the hazard is instantly noticeable even at smaller ad scales.",
+    "citation": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+  },
   "citations": [
-    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "0ms",
+    "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+    "Learn More"
   ]
 }

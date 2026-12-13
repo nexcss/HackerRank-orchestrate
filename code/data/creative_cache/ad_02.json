@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_02",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Get your free kit Safer homes start here",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An instructional ad featuring a woman holding a drill in front of a child playing with blocks and a chest of drawers in the background, with the headline 'Anchoring furniture keeps homes safer'.",
+    "recommended_edit": "Add the copy 'Get your free kit Safer homes start here' and a 'Learn More' CTA to complete the safety campaign message.",
+    "citation": "media/ikea/free-kit-family-context-1336231831609815.jpg"
+  },
   "citations": [
-    "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "0ms",
+    "Get your free kit Safer homes start here",
+    "Learn More"
   ]
 }

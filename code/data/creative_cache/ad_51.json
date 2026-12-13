@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_51",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    3080
+  ],
   "media": [
     {
       "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad showcases the Calico Critters Country Home playset against a festive red background with falling snowflakes, highlighting the toy's detailed rooms and accessories.",
+    "recommended_edit": "The main product shot in the first frame is blurry. Replacing it with a sharp, high-resolution view of the house would immediately grab attention and improve perceived quality.",
+    "citation": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+  },
   "citations": [
-    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "0ms",
+    "3080ms",
+    "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "Shop Now"
   ]
 }

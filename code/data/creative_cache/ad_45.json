@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_45",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1835
+  ],
   "media": [
     {
       "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It\u2019s time to switch",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad featuring a Samsung Galaxy Z Fold8 highlighting 'Quick Share' and AirDrop capability, with a call to action 'Learn More'.",
+    "recommended_edit": "Ensure the phone model designation matches current product timelines; Galaxy Z Fold8 may need updating to the correct current generation (e.g., Z Fold5 or Z Fold6).",
+    "citation": "media/samsung/fold8-quick-share-2640137879781161.mp4"
+  },
   "citations": [
-    "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "0ms",
+    "1835ms",
+    "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It\u2019s time to switch",
+    "Learn More"
   ]
 }

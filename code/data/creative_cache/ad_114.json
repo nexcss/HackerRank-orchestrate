@@ -1,17 +1,30 @@
 {
   "ad_id": "ad_114",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1000
+  ],
   "media": [
     {
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A video ad showing a messaging interface in a group chat (\"Damson & Rye crew\") discussing shifts (\"Anyone take my Thu close?\", \"Running 10 late\", \"Off Fri-Mon?\") with text overlay \"Still sorting shifts in the group chat?\" transitioning to a Lovable input box \"Ask Lovable...\".",
+    "recommended_edit": "The ad effectively highlights a common pain point with team messaging for scheduling and pivots smoothly to the product. No major edits are necessary, but ensuring the text contrast and transition timing remain clean is key.",
+    "citation": "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+  },
   "citations": [
-    "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "0ms",
+    "1000ms",
+    "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish."
   ]
 }

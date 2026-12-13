@@ -14,7 +14,7 @@ Main creative brain for live ads. Inspects media via `code/data/derived_media.sq
 - `reserved_test_usd: float = 0.0`
 - `reserved_edit_usd: float = 0.0`
 - `prompt_version: str = "v1"`
-- `model_name: str = "gemini-2.5-flash"`
+- `model_name: str | None = None` (defaults to `GEMINI_MODEL` via `code/llm/gemini_client.py`)
 
 ## 3. Outputs (Fixed Handoff Object)
 ```json

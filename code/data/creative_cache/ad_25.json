@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_25",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+  "cta": "Download",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features the Postman logo and branding, with the headline 'A faster way to tame API sprawl.' Alongside descriptive text and a 'Read the guide' CTA button, it displays an e-book cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+    "recommended_edit": "Update the ad copy to focus specifically on financial services, changing the text to: 'Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.' and change the CTA to 'Download'.",
+    "citation": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+  },
   "citations": [
-    "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "0ms",
+    "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+    "Download"
   ]
 }

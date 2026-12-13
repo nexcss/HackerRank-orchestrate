@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_23",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1168
+  ],
   "media": [
     {
       "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a purple backdrop with white dots resembling snow and a dashed border. In the second frame, Santa appears on the right side. The text mentions 'Send a free gift secretly to someone special' and 'Search Cadbury Secret Santa'.",
+    "recommended_edit": "Update the static frame text to match the requested copy 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026' and update the CTA to 'Learn More'.",
+    "citation": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4 at 0ms"
+  },
   "citations": [
-    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "0ms",
+    "1168ms",
+    "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+    "Learn More"
   ]
 }

@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_81",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2669
+  ],
   "media": [
     {
       "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a woman receiving Amazon Grocery deliveries at her front door, followed by a close-up of a smartphone displaying the Amazon Grocery app with the text 'Low prices, every day'.",
+    "recommended_edit": "Ensure the brand logo and text on the grocery bags are crisp and legible in high-definition displays to enhance brand recognition.",
+    "citation": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+  },
   "citations": [
-    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "0ms",
+    "2669ms",
+    "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+    "Shop Now"
   ]
 }

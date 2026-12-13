@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_115",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    6867
+  ],
   "media": [
     {
       "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": null,
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a young man talking to the camera in a room decorated with a wall painting and a shelf with books. The transition to the second frame shows a heavy white/yellow flash with the text 'somewhere else.' overlaying the video.",
+    "recommended_edit": "Remove the harsh flashing transition effect or tone down the exposure blinding flash, as it can be visually jarring and unpleasant for viewers.",
+    "citation": "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+  },
   "citations": [
-    "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "0ms",
+    "6867ms"
   ]
 }

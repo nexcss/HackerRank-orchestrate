@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_28",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An AT&T ad with a blue background, the AT&T logo, and promotional text stating 'Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines'. Four hands are shown holding smartphones in different colors: yellow, white, turquoise, and orange.",
+    "recommended_edit": "To fulfill the requested copy update, add the text 'Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.' and include a 'Shop Now' call-to-action button, while keeping the core pricing and visual elements legible.",
+    "citation": "media/att/bring-your-phone-still-1448495016928983.jpg"
+  },
   "citations": [
-    "media/att/bring-your-phone-still-1448495016928983.jpg"
+    "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "0ms",
+    "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+    "Shop Now"
   ]
 }

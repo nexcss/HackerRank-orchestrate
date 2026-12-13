@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_69",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2680
+  ],
   "media": [
     {
       "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Two consecutive frames from a Red Bull ad featuring festive holiday characters (people dressed with reindeer antlers and dancing reindeer) dancing and celebrating. The second frame introduces a close-up angle of a Red Bull can being held out.",
+    "recommended_edit": "Ensure seamless transition between wide shots and product close-ups during the festive campaign video.",
+    "citation": "media/red-bull/festive-plans-1-1141689365129194.mp4"
+  },
   "citations": [
-    "media/red-bull/festive-plans-1-1141689365129194.mp4"
+    "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "0ms",
+    "2680ms",
+    "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+    "Learn more"
   ]
 }

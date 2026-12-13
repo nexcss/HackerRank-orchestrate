@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_75",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for the Renault Kangoo Van featuring a white van, white text 'RENAULT KANGOO VAN' on the top left, and the Renault diamond logo at the bottom right against a light grey gradient background.",
+    "recommended_edit": "To better align with the copy 'Could the Kangoo E-Tech electric work for your next route?', update the front license plate or add a badge to subtly indicate 'E-Tech Electric' on the vehicle, making the electrification message more prominent.",
+    "citation": "media/renault/discover-kangoo-28046608111677272.jpg"
+  },
   "citations": [
-    "media/renault/discover-kangoo-28046608111677272.jpg"
+    "media/renault/discover-kangoo-28046608111677272.jpg",
+    "0ms",
+    "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+    "Learn More"
   ]
 }

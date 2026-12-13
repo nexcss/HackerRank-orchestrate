@@ -1,8 +1,10 @@
 {
   "ad_id": "ad_33",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
@@ -37,8 +39,15 @@
       "media_type": "image"
     }
   ],
+  "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Four product images of DailyObjects Stack Leatherette phone cases displayed across different angles, showing color variations (navy blue, burgundy/red, tan/beige, and black) with textured leatherette finish and raised camera bezels.",
+    "recommended_edit": "The images effectively showcase the product texture, colors, and camera protection features, but ensure all color variants are clearly linked to phone models as requested in the copy.",
+    "citation": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg"
+  },
   "citations": [
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
@@ -47,6 +56,8 @@
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
     "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
-    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg"
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "0ms",
+    "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
   ]
 }

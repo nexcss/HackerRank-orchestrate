@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_48",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "GPU-driven NVIDIA DGX\u2122 systems with Intel\u00ae Xeon\u00ae CPUs deliver predictable costs and unmatched AI performance at scale.",
+  "cta": "Download",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A clean, well-lit server room lined with rows of server racks, featuring a raised floor with white grates and a corridor leading to glass doors in the background.",
+    "recommended_edit": "Overlay the promotional text 'GPU-driven NVIDIA DGX\u2122 systems with Intel\u00ae Xeon\u00ae CPUs deliver predictable costs and unmatched AI performance at scale.' alongside a 'Download' call-to-action button to highlight enterprise hardware capabilities for AI workloads.",
+    "citation": "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+  },
   "citations": [
-    "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "0ms",
+    "GPU-driven NVIDIA DGX\u2122 systems with Intel\u00ae Xeon\u00ae CPUs deliver predictable costs and unmatched AI performance at scale.",
+    "Download"
   ]
 }

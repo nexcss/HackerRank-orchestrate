@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_57",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a clean, minimalist UI graphic showing Ramp's 'AI token spend' interface against a green blurred background, highlighting metrics like total spend ($106K), output tokens (2.46B), and provider tracking (Cursor).",
+    "recommended_edit": "To optimize this ad for conversion, consider making the call-to-action (CTA) more prominent directly within the image or adding a clear visual device leading the viewer's eye to the 'Learn More' action.",
+    "citation": "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+  },
   "citations": [
-    "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "0ms",
+    "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+    "Learn More"
   ]
 }

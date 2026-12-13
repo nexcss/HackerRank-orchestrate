@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_30",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1267
+  ],
   "media": [
     {
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a solid blue background that transitions into text reading 'Same phones. New plan.'",
+    "recommended_edit": "Incorporate the brand's exact promotional copy ('Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.') and CTA ('Learn More') directly into the video to ensure compliance with the campaign brief.",
+    "citation": "media/att/bring-your-phone-video-1001434886017838.mp4 at 0ms"
+  },
   "citations": [
-    "media/att/bring-your-phone-video-1001434886017838.mp4"
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "0ms",
+    "1267ms",
+    "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+    "Learn More"
   ]
 }

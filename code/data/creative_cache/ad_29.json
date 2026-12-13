@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_29",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1267
+  ],
   "media": [
     {
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The first image is a solid blue background, and the second image features the same blue background with white text reading 'Same phones. New plan.' against a curved white border at the top.",
+    "recommended_edit": "To align the ad with the prompt's copy ('Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.') and CTA ('Learn More'), the second image's text should be replaced with this new messaging and a clear 'Learn More' button.",
+    "citation": "Same phones."
+  },
   "citations": [
-    "media/att/bring-your-phone-video-1001434886017838.mp4"
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "0ms",
+    "1267ms",
+    "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+    "Learn More"
   ]
 }

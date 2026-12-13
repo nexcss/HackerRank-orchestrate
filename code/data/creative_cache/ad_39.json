@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_39",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The image features a concept render of a black smartphone resembling an iPhone placed next to another showing its front display, with the copy 'Save on a new iPhone 18 Pro by trading in your Android phone.' and CTA 'Shop Now'.",
+    "recommended_edit": "Ensure the image asset resolution matches the banner aspect ratio precisely to avoid cropping key elements.",
+    "citation": "media/apple/android-trade-in-1059952120380116.jpg"
+  },
   "citations": [
-    "media/apple/android-trade-in-1059952120380116.jpg"
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "0ms",
+    "Save on a new iPhone 18 Pro by trading in your Android phone.",
+    "Shop Now"
   ]
 }

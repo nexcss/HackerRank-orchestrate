@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_90",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Must-Haves from \u20b9199 New user offer: Get 10% off upto Rs 100 on your first",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A red fitness twisting disc with textured foot placements, magnetic nodes, and a central pivot on a white base.",
+    "recommended_edit": "Overlay sale badge 'Must-Haves from \u20b9199' and 'Shop Now' CTA clearly across the lower section without blocking the product.",
+    "citation": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+  },
   "citations": [
-    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "0ms",
+    "Must-Haves from \u20b9199 New user offer: Get 10% off upto Rs 100 on your first",
+    "Shop Now"
   ]
 }

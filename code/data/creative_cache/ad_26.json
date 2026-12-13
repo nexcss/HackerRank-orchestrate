@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_26",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+  "cta": "Download",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad featuring the Postman logo and headline 'A faster way to tame API sprawl.' next to an e-book cover titled 'Platform Engineering for Financial Services'. There is an orange 'Read the guide' CTA button and peach gradient background.",
+    "recommended_edit": "Update the copy to 'Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.' and change the CTA button text to 'Download'.",
+    "citation": "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+  },
   "citations": [
-    "media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "0ms",
+    "Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.",
+    "Download"
   ]
 }

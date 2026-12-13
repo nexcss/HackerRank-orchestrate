@@ -1,10 +1,23 @@
 {
   "ad_id": "ad_60",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [],
+  "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+  "cta": "Schedule a test post",
   "has_audio": true,
   "audio_note": null,
-  "citations": []
+  "vlm_summary": {
+    "visual_summary": "An advertisement featuring text prompting the user to schedule a test post and open the scheduled post preview, with a corresponding CTA.",
+    "recommended_edit": "The ad copy and CTA are clear and functional; no immediate edits are necessary.",
+    "citation": "Schedule a test post"
+  },
+  "citations": [
+    "0ms",
+    "Schedule a test post\nOpen on the scheduled post preview",
+    "Schedule a test post"
+  ]
 }

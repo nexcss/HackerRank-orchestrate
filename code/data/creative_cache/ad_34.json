@@ -1,17 +1,28 @@
 {
   "ad_id": "ad_34",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A woman wearing a black blazer and dark shirt holds a red phone case with three circular camera cutouts and a distinct logo at the bottom corner, showcasing its sleek texture.",
+    "recommended_edit": "The lighting on the subject's face is a bit dim and lacks pop. Enhancing the facial highlights and slightly brightening the overall scene will draw more focus to the person and the product.",
+    "citation": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  },
   "citations": [
-    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "0ms",
+    "Find the Stack Leatherette case for your phone model and pick the colour that suits you."
   ]
 }

@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_76",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+  "cta": "Book Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for the Renault Kangoo E-Tech Electric van, featuring the vehicle parked against a backdrop of colorful buildings under a blue sky, complete with the Renault logo and headline 'Renault Kangoo E-Tech Electric'.",
+    "recommended_edit": "To enhance commercial impact for small fleet owners, overlay the copy 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' along with a clear 'Book Now' CTA button.",
+    "citation": "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  },
   "citations": [
-    "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "0ms",
+    "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+    "Book Now"
   ]
 }

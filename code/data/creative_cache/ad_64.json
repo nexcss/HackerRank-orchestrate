@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_64",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad displays an image of a DraftKings promotion showing a user winning $50,000 with a single $3 lineup, alongside a smartphone screen displaying fantasy football player scores and total fantasy points.",
+    "recommended_edit": "To implement the requested copy 'New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.' and CTA 'Install Now', overlay these elements clearly onto the dark background or near the footer while ensuring readability.",
+    "citation": "media/draftkings/football-season-app-1321092556798997.jpg"
+  },
   "citations": [
-    "media/draftkings/football-season-app-1321092556798997.jpg"
+    "media/draftkings/football-season-app-1321092556798997.jpg",
+    "0ms",
+    "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+    "Install Now"
   ]
 }

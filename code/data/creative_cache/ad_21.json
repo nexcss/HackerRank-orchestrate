@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_21",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    550
+  ],
   "media": [
     {
       "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+  "cta": "Learn More",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The first frame displays the closed purple 'Cadbury Secret Santa Postal Service' window with festive lights. In the second frame, the blind rolls up to reveal a postman standing inside the festive kiosk.",
+    "recommended_edit": "Ensure smoother transition timing when the postal worker's blind opens to maintain viewer engagement and clarity of the service offering.",
+    "citation": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4 at 0ms"
+  },
   "citations": [
-    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "0ms",
+    "550ms",
+    "What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026",
+    "Learn More"
   ]
 }

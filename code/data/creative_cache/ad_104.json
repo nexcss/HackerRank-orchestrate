@@ -1,8 +1,10 @@
 {
   "ad_id": "ad_104",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
@@ -17,11 +19,20 @@
       "media_type": "image"
     }
   ],
+  "ad_copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "Three promotional images showcasing CHAGEE's Tiramisu tea series. The first image displays 'tea'ramisu Da Hong Pao Milk Tea with Cap' featuring a clear plastic cup with a tiramisu base, Da Hong Pao tea, and a cocoa dusting cap. The second image shows two versions of 'tea'ramisu Matcha Latte', one with a matcha tea base and tiramisu base, and another with a silky cap. The third image presents the hot version of 'tea'ramisu Da Hong Pao Milk Tea in a patterned paper cup with a black lid. All images use polaroid-style frames and handwritten annotations detailing ingredients and flavor profiles.",
+    "recommended_edit": "To enhance ad performance, consider consolidating these three distinct menu items into a single carousel or multi-panel advertisement format that clearly highlights the choice between Matcha and Da Hong Pao, as well as the 'with Cap' variation option.",
+    "citation": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+  },
   "citations": [
     "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
     "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
-    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+    "0ms",
+    "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup"
   ]
 }

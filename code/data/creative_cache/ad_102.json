@@ -1,17 +1,28 @@
 {
   "ad_id": "ad_102",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+  "cta": null,
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for CHAGEE's tea'ramisu Da Hong Pao Milk Tea with Cap, featuring a cup of the drink in a polaroid frame and handwritten text detailing its ingredients and qualities.",
+    "recommended_edit": "None",
+    "citation": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+  },
   "citations": [
-    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "0ms",
+    "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop."
   ]
 }

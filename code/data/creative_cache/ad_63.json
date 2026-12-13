@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_63",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features a dark, textured background resembling dragon scales with an orange banner at the top that reads 'INTRODUCING' in black text. Below, the main text 'BATTLE ROYALE' is displayed in bold, white, italicized letters featuring an orange crown icon above 'BATTLE' and orange framing corners. At the bottom, legal gambling helpline information is present alongside the DraftKings logo and the NFL official partner logo.",
+    "recommended_edit": "To better align with the primary ad copy ('Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.') and the 'Install Now' CTA, the ad layout could benefit from adding the explicit CTA button near the bottom alongside the app logos to drive user engagement and installs.",
+    "citation": "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  },
   "citations": [
-    "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "0ms",
+    "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+    "Install Now"
   ]
 }

@@ -1,10 +1,23 @@
 {
   "ad_id": "ad_59",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [],
+  "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+  "cta": "Schedule a test post",
   "has_audio": true,
   "audio_note": null,
-  "citations": []
+  "vlm_summary": {
+    "visual_summary": "A promotional ad featuring text about scheduling a test post, opening it on the calendar, and a scheduling checklist, with the call-to-action button 'Schedule a test post'.",
+    "recommended_edit": "Make the call-to-action button more prominent and contrasting to increase click-through rates.",
+    "citation": "Schedule a test post"
+  },
+  "citations": [
+    "0ms",
+    "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+    "Schedule a test post"
+  ]
 }

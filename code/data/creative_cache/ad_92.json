@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_92",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A clean side profile shot of the Nike Air Monarch IV white and navy sneaker on a stark white background.",
+    "recommended_edit": "The image is sharp and properly captures the product; no major edits needed, though adding lifestyle background elements could enhance appeal if context is desired.",
+    "citation": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+  },
   "citations": [
-    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "0ms",
+    "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+    "Shop Now"
   ]
 }

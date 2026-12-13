@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_24",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+  "cta": "Download",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad features the Postman logo and large bold text that reads 'A faster way to tame API sprawl.' Below is subtitle text about platform engineering tips, an orange 'Read the guide' button, and an image of a guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+    "recommended_edit": "Replace the generic 'Read the guide' CTA with a more specific action based on the ad copy, such as 'Download the guide', to improve alignment.",
+    "citation": "media/postman/api-platform-guide-908447204974668.jpg"
+  },
   "citations": [
-    "media/postman/api-platform-guide-908447204974668.jpg"
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "0ms",
+    "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+    "Download"
   ]
 }

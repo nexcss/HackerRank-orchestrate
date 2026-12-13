@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_08",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+  "cta": "Shop Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An ad featuring Apple products including iPhones with cases, an iPad with keyboard, and an AirTag against a beige background, with dark green boxes highlighting the lower items.",
+    "recommended_edit": "Ensure the image composition is optimized for clear product visibility across all devices.",
+    "citation": "media/target/apple-holiday-assortment-1332346628909092.jpg"
+  },
   "citations": [
-    "media/target/apple-holiday-assortment-1332346628909092.jpg"
+    "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "0ms",
+    "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+    "Shop Now"
   ]
 }

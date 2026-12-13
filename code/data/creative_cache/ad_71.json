@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_71",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "An advertisement for an Amul Ice-cream Parlour showing the storefront with orange seating, the Amul branding, promotional text 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.', and an address at the bottom.",
+    "recommended_edit": "Update the address text block at the bottom with the new location details: 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR,SAMBHAJINAGAR,MAHARASHTRA-431136'.",
+    "citation": "0ms"
+  },
   "citations": [
-    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "0ms",
+    "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+    "Learn more"
   ]
 }

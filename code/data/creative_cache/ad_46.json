@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_46",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you\u2019ll need to make.",
+  "cta": "Learn more",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A close-up shot of a woman with long red braids inserting or adjusting a beige NVIDIA server blade into a server rack.",
+    "recommended_edit": "The composition and focus on the server infrastructure are clear, but adding an overlay graphic highlighting the 'NVIDIA DGX guide' text could better align with the call to action.",
+    "citation": "media/nvidia/ai-factory-build-1713723466935127.jpg"
+  },
   "citations": [
-    "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "0ms",
+    "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you\u2019ll need to make.",
+    "Learn more"
   ]
 }

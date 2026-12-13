@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_52",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    1635
+  ],
   "media": [
     {
       "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Discover the Calico Critters Red Roof Cozy Cottage\u2014your new home-sweet-home in Calico Village! \ud83c\udfe1\u2728",
+  "cta": "Shop now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad showcases the Calico Critters Red Roof Cozy Cottage toy, featuring a detailed dollhouse surrounded by miniature animal figures in an outdoor setting, and children playing with the toy indoors.",
+    "recommended_edit": "Ensure the text overlay and CTA directly highlight the playful imagination inspired by the toy.",
+    "citation": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+  },
   "citations": [
-    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "0ms",
+    "1635ms",
+    "Discover the Calico Critters Red Roof Cozy Cottage\u2014your new home-sweet-home in Calico Village! \ud83c\udfe1\u2728",
+    "Shop now"
   ]
 }

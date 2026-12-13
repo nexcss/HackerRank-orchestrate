@@ -1,0 +1,31 @@
+{
+  "ad_id": "ad_14",
+  "model_name": "gemini-3.5-flash-lite",
+  "prompt_version": "v1",
+  "frame_timestamps": [
+    0,
+    3100
+  ],
+  "media": [
+    {
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media_type": "video"
+    }
+  ],
+  "ad_copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+  "cta": "Install Now",
+  "has_audio": true,
+  "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The ad displays a Starbucks rewards promotion with a phone mockup showing an order review screen, accompanied by holiday-themed imagery, stylized star illustrations, and soft background music indicator.",
+    "recommended_edit": "Ensure the brand logo and text contrast are clearly visible across varying background opacities and transition moments in the video sequence.",
+    "citation": "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+  },
+  "citations": [
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "0ms",
+    "3100ms",
+    "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+    "Install Now"
+  ]
+}

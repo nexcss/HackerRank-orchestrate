@@ -1,17 +1,31 @@
 {
   "ad_id": "ad_35",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0,
+    2067
+  ],
   "media": [
     {
       "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
       "media_type": "video"
     }
   ],
+  "ad_copy": "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+  "cta": "Shop now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "The first frame is completely black, and the second frame shows a close-up of a dark red textured phone case with a logo being revealed through a dusty or disintegrating transition effect.",
+    "recommended_edit": "Remove the initial completely black frame (0ms) so the video starts directly with the product close-up shot for better engagement.",
+    "citation": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+  },
   "citations": [
-    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4"
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "0ms",
+    "2067ms",
+    "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+    "Shop now"
   ]
 }

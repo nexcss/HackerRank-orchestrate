@@ -1,17 +1,29 @@
 {
   "ad_id": "ad_100",
-  "model_name": "gemini-2.5-flash",
+  "model_name": "gemini-3.5-flash-lite",
   "prompt_version": "v1",
-  "frame_timestamps": [],
+  "frame_timestamps": [
+    0
+  ],
   "media": [
     {
       "media_path": "media/puma/app-early-access-1829335934289583.jpg",
       "media_type": "image"
     }
   ],
+  "ad_copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+  "cta": "Install Now",
   "has_audio": true,
   "audio_note": null,
+  "vlm_summary": {
+    "visual_summary": "A Puma promotional ad featuring two models in vintage-inspired tracksuits and red sneakers inside a retro room with a boombox and fan. The Puma logo is in the top left corner.",
+    "recommended_edit": "The ad is visually engaging and fits the retro aesthetic well. No immediate edits needed.",
+    "citation": "media/puma/app-early-access-1829335934289583.jpg"
+  },
   "citations": [
-    "media/puma/app-early-access-1829335934289583.jpg"
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "0ms",
+    "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+    "Install Now"
   ]
 }
